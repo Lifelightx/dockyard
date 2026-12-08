@@ -6,7 +6,7 @@
   **A beautiful, cross-platform desktop GUI for Docker and Kubernetes.**  
   Built with [Tauri](https://tauri.app), [React](https://react.dev), and [Rust](https://www.rust-lang.org/).
 
-  ![Version](https://img.shields.io/badge/version-0.1.0-blue?style=flat-square)
+  ![Version](https://img.shields.io/badge/version-1.0.0-green?style=flat-square)
   ![Platform](https://img.shields.io/badge/platform-Linux%20%7C%20macOS%20%7C%20Windows-lightgrey?style=flat-square)
   ![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
   ![Tauri](https://img.shields.io/badge/Tauri-v2-orange?style=flat-square)
